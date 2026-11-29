@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-22T09:48:33.329113+00:00",
+  "generated_at": "2026-11-29T10:26:37.812562+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "input_post_count": 189,
+  "input_post_count": 191,
   "kept_count": 91,
   "usage": {
-    "input_tokens": 3064,
-    "output_tokens": 230,
-    "estimated_cost_usd": 0.004214,
+    "input_tokens": 2171,
+    "output_tokens": 204,
+    "estimated_cost_usd": 0.0031910000000000003,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -1711,6 +1711,24 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "Post references existing War Cycle model dates (2027 tensions, 2029 turning point) without amending or refining them; explicitly disclaims specific prediction ('does not guarantee an invasion on any particular date'), making this reference-only commentary rather than a new dated forecast."
+    },
+    {
+      "wp_id": 392962,
+      "title": "The EU Has Adopted the Tactics of Stalin – Fear Free Speech",
+      "link": "https://www.armstrongeconomics.com/international-news/ireland/the-eu-has-adopted-the-tactics-of-stalin-fear-free-speech/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post references existing model output ('computer warn that it may no longer exist post-2029') without amending it; no new dated prediction is presented, only editorial commentary on EU collapse."
+    },
+    {
+      "wp_id": 392955,
+      "title": "The End of the British Pound?",
+      "link": "https://www.armstrongeconomics.com/international-news/britain/the-end-of-the-british-pound/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post references known existing model dates ('2026 can be a high for the pound cyclically' and 'does not look good into 2028') without amending them; year-only '2028' lacks month-level specificity and no new forecast is introduced."
     }
   ]
 }

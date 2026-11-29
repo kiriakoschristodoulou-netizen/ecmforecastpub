@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-22T09:48:30.026866+00:00",
+  "generated_at": "2026-11-29T10:26:34.921355+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "post_count": 1573,
-  "kept_count": 189,
+  "post_count": 1603,
+  "kept_count": 191,
   "usage": {
-    "input_tokens": 32849,
-    "output_tokens": 2549,
-    "estimated_cost_usd": 0.045594,
+    "input_tokens": 29894,
+    "output_tokens": 2497,
+    "estimated_cost_usd": 0.042379,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -14167,6 +14167,276 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "Daily market roundup reporting current and past prices; standard Market Talk post with no ECM reference or future-dated prediction."
+    },
+    {
+      "wp_id": 392962,
+      "title": "The EU Has Adopted the Tactics of Stalin – Fear Free Speech",
+      "link": "https://www.armstrongeconomics.com/international-news/ireland/the-eu-has-adopted-the-tactics-of-stalin-fear-free-speech/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2029-01-01",
+      "reason": "Post references the computer warning that the EU 'may no longer exist post-2029,' which is a specific ECM-derived prediction of EU collapse by a future date, though the phrasing is somewhat hedged with 'may.'"
+    },
+    {
+      "wp_id": 392846,
+      "title": "The White House Cannot Be the Gatekeeper of Congressional Oversight",
+      "link": "https://www.armstrongeconomics.com/international-news/politics/the-white-house-cannot-be-the-gatekeeper-of-congressional-oversight/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "This is political commentary on current congressional oversight disputes with no ECM model reference, specific dated prediction, or mention of Armstrong's computer or panic cycles."
+    },
+    {
+      "wp_id": 392929,
+      "title": "Greta Thunberg Laughs at the Climate Movement She Helped Create",
+      "link": "https://www.armstrongeconomics.com/world-news/climate/greta-thunberg-laughs-at-the-climate-movement-she-helped-create/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "This is opinion and historical commentary on Greta Thunberg and climate activism with no ECM reference, computer model prediction, or specific dated forecast."
+    },
+    {
+      "wp_id": 392926,
+      "title": "South Korea's $1 Trillion Export Phenomenon",
+      "link": "https://www.armstrongeconomics.com/world-news/world-trade/south-koreas-1-trillion-export-phenomenon/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "This is economic analysis and commentary on South Korea's export success with no ECM reference, computer model prediction, or specific dated forecast."
+    },
+    {
+      "wp_id": 392955,
+      "title": "The End of the British Pound?",
+      "link": "https://www.armstrongeconomics.com/international-news/britain/the-end-of-the-british-pound/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2028-01-01",
+      "reason": "Armstrong's reply explicitly states 'it does not look good into 2028' regarding the British pound following a 2026 cyclical high, which is an ECM-based prediction of pound weakness by 2028."
+    },
+    {
+      "wp_id": 392944,
+      "title": "Armstrong on Sarah Westall",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/armstrong-on-sarah-westall-2/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post linking to a media appearance; no ECM-dated prediction."
+    },
+    {
+      "wp_id": 392919,
+      "title": "Walter Jones – An Unprecedented Legacy",
+      "link": "https://www.armstrongeconomics.com/international-news/politics/walter-jones-an-unprecedented-legacy/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Historical commentary and personal reminiscence about Walter Jones; no ECM reference or dated prediction."
+    },
+    {
+      "wp_id": 392939,
+      "title": "How the Computer Forecasts The Fate of the Dollar",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/foreign-exchange/usd/how-the-computer-forecasts-the-fate-of-the-dollar/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Educational discussion of the computer model's historical methodology and capital flows; no specific future dated ECM prediction in this post."
+    },
+    {
+      "wp_id": 393011,
+      "title": "The West Is Becoming Too Expensive to Have Children",
+      "link": "https://www.armstrongeconomics.com/world-news/civilization/the-west-is-becoming-too-expensive-to-have-children/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of demographic and economic trends in the West with no ECM reference or specific dated prediction."
+    },
+    {
+      "wp_id": 393005,
+      "title": "The German People Do Not Want War",
+      "link": "https://www.armstrongeconomics.com/world-news/war/the-german-people-do-not-want-war/",
+      "is_forecast": false,
+      "confidence": "medium",
+      "predicted_date": null,
+      "reason": "Post references 'European War Cycle' and states 'this is what makes the European War Cycle so important going into 2027' but does not make a specific dated ECM prediction for a concrete event in 2027."
+    },
+    {
+      "wp_id": 393008,
+      "title": "The American Dream Is Becoming an Inheritance",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-american-dream-is-becoming-an-inheritance/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of current wealth inequality trends and historical commentary on monetary policy effects; no ECM reference, no specific dated prediction for a future event."
+    },
+    {
+      "wp_id": 393017,
+      "title": "Forecasting the Long-Term",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/understanding-cycles/forecasting-the-long-term/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Q&A post about Armstrong's forecasting methodology and past accuracy; mentions providing forecasts 'into 2032' at WEC but makes no specific dated prediction or ECM-tied event in this post."
+    },
+    {
+      "wp_id": 393021,
+      "title": "Clash of Civilizations",
+      "link": "https://www.armstrongeconomics.com/armstrong-economics-upcoming-events/world-economic-conference/clash-of-civilizations/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Teaser/promotional post announcing a report on cyclical collapse of Progressive-Socialism; mentions 'date with destiny' but provides no specific future date or concrete predicted event."
+    },
+    {
+      "wp_id": 393014,
+      "title": "Market Talk – November 24, 2026",
+      "link": "https://www.armstrongeconomics.com/market-talk/market-talk-november-24-2026/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Daily market roundup reporting current price movements and indices; no ECM reference or dated prediction."
+    },
+    {
+      "wp_id": 392981,
+      "title": "The Climate Agenda Collapses as the World Confronts an Energy Crisis",
+      "link": "https://www.armstrongeconomics.com/world-news/climate/the-climate-agenda-collapses-as-the-world-confronts-an-energy-crisis/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on COP31 climate summit collapse and energy crisis; no ECM reference or specific dated prediction for a future event."
+    },
+    {
+      "wp_id": 392977,
+      "title": "The Iran War Cost Republicans the Midterms",
+      "link": "https://www.armstrongeconomics.com/international-news/politics/the-iran-war-cost-republicans-the-midterms/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post references the ECM in passing to explain confidence deterioration but makes no specific dated prediction; it analyzes past midterm results and general trends without forecasting a specific future event on a dated turning point."
+    },
+    {
+      "wp_id": 392996,
+      "title": "The Government Now Considers a Happy Housewife Dangerous",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/politically-correct/the-government-now-considers-a-happy-housewife-dangerous/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Opinion piece on government policy and cultural trends with no ECM reference, no specific dated prediction, and no forecast of a concrete future event."
+    },
+    {
+      "wp_id": 392985,
+      "title": "Market Talk – November 23, 2026",
+      "link": "https://www.armstrongeconomics.com/market-talk/market-talk-november-23-2026/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Daily market roundup reporting current trading data with no ECM reference, no specific prediction, and no forecast content."
+    },
+    {
+      "wp_id": 393066,
+      "title": "Gift Knowledge This Holiday Season",
+      "link": "https://www.armstrongeconomics.com/uncategorized/gift-knowledge-this-holiday-season/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Promotional post advertising ticket sales for a conference; contains no ECM reference, no specific dated prediction, and no forecast content."
+    },
+    {
+      "wp_id": 393078,
+      "title": "Australia and the Criminalization of Free Thought",
+      "link": "https://www.armstrongeconomics.com/international-news/australia-oceania/australia-and-the-criminalization-of-free-thought/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Analysis of recent Australian legislation and international censorship trends with no ECM reference, no specific dated prediction, and no forecast of a concrete future event."
+    },
+    {
+      "wp_id": 393084,
+      "title": "Inflation Is Rising, but What Can the Fed Actually Do?",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/inflation-is-rising-but-what-can-the-fed-actually-do/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "General analysis of current inflation, Fed policy, and economic trends without referencing the ECM, computer model, or making a specific dated prediction; this is economic commentary on existing conditions."
+    },
+    {
+      "wp_id": 393071,
+      "title": "Happy Thanksgiving!",
+      "link": "https://www.armstrongeconomics.com/humor/happy-thanksgiving-7/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Brief promotional/meta post with no economic prediction or ECM reference; pure commentary."
+    },
+    {
+      "wp_id": 393041,
+      "title": "Fibonacci a Window into Universe",
+      "link": "https://www.armstrongeconomics.com/uncategorized/fibonacci-a-window-into-universe/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Q&A discussing fractal patterns, the 8.6-year ECM cycle, and Fibonacci sequences philosophically without making a specific dated prediction for a future event; educational commentary about cyclical theory."
+    },
+    {
+      "wp_id": 393089,
+      "title": "Is 100,000 on the Dow Possible?",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/stock-indicies/dow-jones/is-100000-on-the-dow-possible/",
+      "is_forecast": false,
+      "confidence": "medium",
+      "predicted_date": null,
+      "reason": "References a 2013 statement about a Phase Transition into 2032 and mentions discussing it at an upcoming conference, but does not confirm or restate a specific ECM-derived prediction for that date in this post; promotional teaser rather than forecast."
+    },
+    {
+      "wp_id": 393081,
+      "title": "Market Talk – November 25, 2026",
+      "link": "https://www.armstrongeconomics.com/market-talk/market-talk-november-25-2026/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Daily market data roundup ('Market Talk') with no ECM reference or future prediction; purely reporting current price movements."
+    },
+    {
+      "wp_id": 393061,
+      "title": "The 1985 WEC – Understanding Currency",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/foreign-exchange/the-1985-wec-understanding-currency/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Educational commentary on currency understanding with historical video clip; no ECM reference, specific dated prediction, or future forecast."
+    },
+    {
+      "wp_id": 393058,
+      "title": "1999 Edition: Business Cycle & the Future",
+      "link": "https://www.armstrongeconomics.com/armstrong-economics-upcoming-events/world-economic-conference/1999-edition-business-cycle-the-future/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Announcement about portal content and nostalgia regarding 1985 WEC; mentions ECM in passing but contains no specific dated prediction or forecasted event."
+    },
+    {
+      "wp_id": 393172,
+      "title": "Poland Preparing for War",
+      "link": "https://www.armstrongeconomics.com/international-news/poland/poland-preparing-for-war/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "News analysis of Poland's current military spending and budget projections through 2030; no ECM reference, computer model citation, or specific dated ECM-derived prediction."
+    },
+    {
+      "wp_id": 393163,
+      "title": "Zelensky & Ukraine Black Market Weapons Sales",
+      "link": "https://www.armstrongeconomics.com/international-news/ukraine/ukraine-black-market-weapons-sales/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on corruption allegations in Ukraine and historical weapons diversion cases; references a March 2026 past event but contains no ECM model reference or future-dated forecast."
+    },
+    {
+      "wp_id": 393143,
+      "title": "Propaganda vs Truth",
+      "link": "https://www.armstrongeconomics.com/uncategorized/propaganda-vs-truth/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Q&A post with political commentary on Zelensky and historical analysis; no ECM reference, computer model, or specific future-dated prediction."
     }
   ]
 }
