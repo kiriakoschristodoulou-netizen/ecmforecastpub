@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T10:30:45.918246+00:00",
+  "generated_at": "2026-12-01T21:39:17.447060+00:00",
   "feed_type": "public",
-  "source_summary": "39 chart-derived ECM cycle dates + 31 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 158 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
+  "source_summary": "39 chart-derived ECM cycle dates + 31 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
   "forecast_count": 70,
   "forecasts": [
     {
@@ -924,6 +924,18 @@
           "title": "OPEC+ JMMC meeting (estimated, confirm via opec.org)",
           "category": "summit",
           "url": "https://www.opec.org/opec_web/en/press_room/"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Taiwan, Referendum",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       ],
       "origin": "blog",
@@ -956,6 +968,18 @@
           "title": "Spain, Senate and Congress of Deputies",
           "category": "election",
           "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Taiwan, Referendum",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       ],
       "origin": "chart",
@@ -982,6 +1006,12 @@
           "title": "ECB Governing Council monetary policy meeting",
           "category": "central_bank",
           "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Indonesia, Vice President",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
         },
         {
           "date": "2026-12-09",

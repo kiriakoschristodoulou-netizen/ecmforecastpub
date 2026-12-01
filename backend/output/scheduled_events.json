@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-01T10:39:58.380546+00:00",
-  "event_count": 158,
+  "generated_at": "2026-12-01T21:39:17.407152+00:00",
+  "event_count": 164,
   "sources": [
     "fomc",
     "wikipedia_electoral",
@@ -810,10 +810,24 @@
     },
     {
       "date": "2026-11-18",
+      "title": "FOMC meeting",
+      "category": "central_bank",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source": "fomc"
+    },
+    {
+      "date": "2026-11-18",
       "title": "20-Year Bond auction",
       "category": "sovereign_debt",
       "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/",
       "source": "treasury_pattern"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Taiwan, Referendum",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar",
+      "source": "wikipedia_electoral"
     },
     {
       "date": "2026-11-29",
@@ -835,6 +849,13 @@
       "category": "sovereign_debt",
       "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/",
       "source": "treasury_pattern"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Indonesia, Vice President",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar",
+      "source": "wikipedia_electoral"
     },
     {
       "date": "2026-12-17",
@@ -1012,6 +1033,13 @@
       "source": "treasury_pattern"
     },
     {
+      "date": "2027-07-25",
+      "title": "Greece, Parliament",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
+      "source": "wikipedia_electoral"
+    },
+    {
       "date": "2027-07-29",
       "title": "FOMC meeting",
       "category": "central_bank",
@@ -1096,11 +1124,25 @@
       "source": "treasury_pattern"
     },
     {
+      "date": "2027-11-11",
+      "title": "Poland, Sejm and Senate",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
+      "source": "wikipedia_electoral"
+    },
+    {
       "date": "2027-11-17",
       "title": "20-Year Bond auction",
       "category": "sovereign_debt",
       "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/",
       "source": "treasury_pattern"
+    },
+    {
+      "date": "2027-11-18",
+      "title": "FOMC meeting",
+      "category": "central_bank",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source": "fomc"
     },
     {
       "date": "2027-12-08",
