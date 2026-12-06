@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T21:39:17.447060+00:00",
+  "generated_at": "2026-12-06T10:28:51.217179+00:00",
   "feed_type": "public",
-  "source_summary": "39 chart-derived ECM cycle dates + 31 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
-  "forecast_count": 70,
+  "source_summary": "39 chart-derived ECM cycle dates + 32 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
+  "forecast_count": 71,
   "forecasts": [
     {
       "id": "euro-wave2-trough-2026-01-11",
@@ -896,6 +896,50 @@
       ],
       "origin": "blog",
       "first_seen_at": "2026-10-25T07:41:19.584521+00:00"
+    },
+    {
+      "id": "blog-391835",
+      "event_date": "2026-11-01",
+      "title": "DOES THIS LOOK LIKE A STUDENT PROTEST?",
+      "subtitle": "",
+      "category": "ecm_panic",
+      "tag": "civil_unrest_cycle",
+      "importance": "medium",
+      "is_convergence": true,
+      "importance_justification": "Auto-derived from blog post synthesis. Standard blog-derived forecast.",
+      "synthesis": "The Civil Unrest Model flagged 2026 as a major target for European unrest years in advance, and the riots now tearing through France, Belgium, Italy, and Germany are tracking that forecast in real time. The model indicates elevated unrest could persist into November before any temporary reprieve. More critically, the Civil Unrest and War Cycle models are converging simultaneously — a rare alignment pointing toward escalating instability through 2027 and a Panic Cycle in Civil Unrest by 2029.",
+      "source": {
+        "name": "Armstrong Economics blog (public RSS)",
+        "url": "https://www.armstrongeconomics.com/international-news/france/does-this-look-like-a-student-protest/"
+      },
+      "related_events": [
+        {
+          "date": "2026-11-03",
+          "title": "United States, House of Representatives and Senate",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        },
+        {
+          "date": "2026-11-03",
+          "title": "United States, Senate and House of Representatives",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        },
+        {
+          "date": "2026-10-29",
+          "title": "ECB Governing Council monetary policy meeting",
+          "category": "central_bank",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+        },
+        {
+          "date": "2026-10-27",
+          "title": "Israel, Knesset",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2026_national_electoral_calendar"
+        }
+      ],
+      "origin": "blog",
+      "first_seen_at": "2026-12-06T10:28:51.217179+00:00"
     },
     {
       "id": "blog-391914",

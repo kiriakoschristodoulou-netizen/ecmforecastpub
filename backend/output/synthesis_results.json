@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T10:30:45.779136+00:00",
+  "generated_at": "2026-12-06T10:28:51.078502+00:00",
   "partial": false,
   "model": "claude-sonnet-4-6",
-  "post_count": 31,
+  "post_count": 32,
   "usage": {
     "input_tokens": 91164,
-    "output_tokens": 9288,
-    "estimated_cost_usd": 0.412812,
+    "output_tokens": 9237,
+    "estimated_cost_usd": 0.41204700000000005,
     "model": "claude-sonnet-4-6"
   },
   "results": [
@@ -288,8 +288,17 @@
       "synthesis": "The ECM forecast flags December 16, 2026 as a near-term crest for the French protest movement, which escalated into nationwide unrest beginning October 17, 2026. France's public spending at 57.3% of GDP—the EU's highest—is identified as the structural driver compressing living standards and fueling social instability. The model further indicates protest intensity could peak as late as August 2027, with the risk of government collapse rising into 2028–2029 as a global recession amplifies pressure.",
       "category_suggestion": "geopolitical_cycle",
       "tag_suggestion": "france_political_inflection"
+    },
+    {
+      "wp_id": 391835,
+      "title": "DOES THIS LOOK LIKE A STUDENT PROTEST?",
+      "link": "https://www.armstrongeconomics.com/international-news/france/does-this-look-like-a-student-protest/",
+      "predicted_date": "2026-11-01",
+      "synthesis": "The Civil Unrest Model flagged 2026 as a major target for European unrest years in advance, and the riots now tearing through France, Belgium, Italy, and Germany are tracking that forecast in real time. The model indicates elevated unrest could persist into November before any temporary reprieve. More critically, the Civil Unrest and War Cycle models are converging simultaneously — a rare alignment pointing toward escalating instability through 2027 and a Panic Cycle in Civil Unrest by 2029.",
+      "category_suggestion": "ecm_panic",
+      "tag_suggestion": "civil_unrest_cycle"
     }
   ],
-  "auto_cleaned_at": "2026-11-29T10:30:45.871730+00:00",
-  "auto_clean_dropped": 60
+  "auto_cleaned_at": "2026-12-06T10:28:51.166761+00:00",
+  "auto_clean_dropped": 59
 }

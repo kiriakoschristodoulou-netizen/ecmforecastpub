@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T10:26:34.921355+00:00",
+  "generated_at": "2026-12-06T10:24:55.158484+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "post_count": 1603,
+  "post_count": 1620,
   "kept_count": 191,
   "usage": {
-    "input_tokens": 29894,
-    "output_tokens": 2497,
-    "estimated_cost_usd": 0.042379,
+    "input_tokens": 17290,
+    "output_tokens": 1509,
+    "estimated_cost_usd": 0.024835,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -14437,6 +14437,159 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "Q&A post with political commentary on Zelensky and historical analysis; no ECM reference, computer model, or specific future-dated prediction."
+    },
+    {
+      "wp_id": 393215,
+      "title": "Was COVID a USAID-Funded Disaster?",
+      "link": "https://www.armstrongeconomics.com/world-news/corruption/was-covid-a-usaid-funded-disaster/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Historical commentary on COVID origins and USAID funding with no ECM reference or dated prediction; discusses past events and policy analysis only."
+    },
+    {
+      "wp_id": 393229,
+      "title": "The Seventh US Bank Failure",
+      "link": "https://www.armstrongeconomics.com/world-news/banking-crisis/the-seventh-us-bank-failure/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of current bank failure (past event from 2026-11-28) with general warning about regional banking sector 'going into 2027' but no specific ECM-derived prediction or model reference."
+    },
+    {
+      "wp_id": 393225,
+      "title": "France Enters Recession",
+      "link": "https://www.armstrongeconomics.com/international-news/france/france-enters-recession/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on France's current recession and bond market conditions with general observation about 'going into 2027' but no ECM reference or specific dated prediction."
+    },
+    {
+      "wp_id": 393107,
+      "title": "Licenses for Kitchen Knives?",
+      "link": "https://www.armstrongeconomics.com/international-news/britain/licenses-for-kitchen-knives/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Opinion piece on British knife regulations and government policy without any ECM reference or specific dated prediction."
+    },
+    {
+      "wp_id": 393110,
+      "title": "Greece's Recovery on Paper & the Impoverishment of Its People",
+      "link": "https://www.armstrongeconomics.com/international-news/greece/greeces-recovery-on-paper-the-impoverishment-of-its-people/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on Greece's economic conditions and cost-of-living crisis with observation about 'going into 2027' but no ECM reference or specific dated prediction of a turning point."
+    },
+    {
+      "wp_id": 393364,
+      "title": "2026 WEC Gold Report",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/precious-metals/gold/2026-wec-gold-report/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post about uploading a report to the portal for the December 2026 World Economic Conference; no ECM-dated prediction."
+    },
+    {
+      "wp_id": 393343,
+      "title": "WEC 2026 AI Bubble Report",
+      "link": "https://www.armstrongeconomics.com/uncategorized/wec-2026-ai-bubble-report/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of AI bubble and political commentary regarding 2028 election; promotional content about WEC conference; no specific ECM-derived dated prediction for a future event."
+    },
+    {
+      "wp_id": 393308,
+      "title": "Time is Running Out",
+      "link": "https://www.armstrongeconomics.com/uncategorized/time-is-running-out/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post advertising virtual tickets for the 2026 World Economic Conference (December 4–6, which is imminent/past); no ECM-dated forecast."
+    },
+    {
+      "wp_id": 393322,
+      "title": "Russia Will Not Pay the Debts of Europe",
+      "link": "https://www.armstrongeconomics.com/world-news/war/russia-will-not-pay-the-debts-of-europe/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of Europe's debt and Russia's refusal to pay reparations; historical and geopolitical commentary without ECM reference or specific dated prediction."
+    },
+    {
+      "wp_id": 393221,
+      "title": "Britain Is Preparing for a Wartime Mobilization",
+      "link": "https://www.armstrongeconomics.com/world-news/war/britain-is-preparing-for-a-wartime-mobilization/",
+      "is_forecast": false,
+      "confidence": "medium",
+      "predicted_date": null,
+      "reason": "Analysis of Britain's military mobilization preparations and reference to 2027 as 'a particularly serious period of geopolitical risk' in 'our war models'; however, this is contextual observation and not a specific ECM-dated prediction of a concrete event."
+    },
+    {
+      "wp_id": 393332,
+      "title": "The Energy Report Will Be in Your Portal",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/energy/the-energy-port-will-be-in-your-portal/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post mentions 'crazy movements' heading into 2027 but provides no specific ECM-dated prediction, specific event, or model reference—only promotional teaser language."
+    },
+    {
+      "wp_id": 393271,
+      "title": "Kim Jong-un Visits Xi Jinping",
+      "link": "https://www.armstrongeconomics.com/international-news/china/kim-jong-un-visits-xi-jinping/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Geopolitical analysis and commentary on Kim Jong-un's visit and Asia-Europe dynamics heading into 2027; no ECM model reference, specific dated prediction, or concrete forecast event tied to a future date."
+    },
+    {
+      "wp_id": 393265,
+      "title": "Job Openings Rise – Hires Decline",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/job-openings-the-decline-in-economic-confidence/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Economic commentary on job market trends, employer behavior, and business confidence; no ECM reference or specific dated prediction of a turning point."
+    },
+    {
+      "wp_id": 393207,
+      "title": "The Billionaire Club",
+      "link": "https://www.armstrongeconomics.com/world-news/corruption/the-billionaire-club/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Historical narrative about Bill Browder, Hermitage Capital, and the 1998 Russian financial crisis (past event); mentions 1998 WEC forecast which is historical context, not a future ECM-dated prediction."
+    },
+    {
+      "wp_id": 393279,
+      "title": "Here Come the Left",
+      "link": "https://www.armstrongeconomics.com/international-news/politics/here-come-the-left/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Political opinion piece on gender/reproductive topics with casual phrase 'Welcome of 2027 to 2029' used as rhetorical flourish; no ECM reference, specific event prediction, or dated forecast."
+    },
+    {
+      "wp_id": 393314,
+      "title": "India Is Winning in a Fragmented World Economy",
+      "link": "https://www.armstrongeconomics.com/international-news/india/india-is-winning-in-a-fragmented-world-economy/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post analyzes India's current economic performance and geopolitical positioning with no ECM reference, specific dated prediction, or future turning point; it is economic commentary on existing trends."
+    },
+    {
+      "wp_id": 393311,
+      "title": "Europe Confronts the Long-Term Cost of Ukrainian Refugees",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/europe-confronts-the-long-term-cost-of-ukrainian-refugees/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post discusses Zurich's policy change in March 2027 and federal protection extension to March 2028 as context for current refugee crisis analysis, but makes no ECM-based prediction of a specific future event or turning point."
     }
   ]
 }
