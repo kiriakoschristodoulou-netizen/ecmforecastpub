@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T10:28:51.078502+00:00",
+  "generated_at": "2026-12-13T16:04:48.317400+00:00",
   "partial": false,
   "model": "claude-sonnet-4-6",
-  "post_count": 32,
+  "post_count": 33,
   "usage": {
-    "input_tokens": 91164,
-    "output_tokens": 9237,
-    "estimated_cost_usd": 0.41204700000000005,
+    "input_tokens": 92034,
+    "output_tokens": 9382,
+    "estimated_cost_usd": 0.416832,
     "model": "claude-sonnet-4-6"
   },
   "results": [
@@ -297,8 +297,17 @@
       "synthesis": "The Civil Unrest Model flagged 2026 as a major target for European unrest years in advance, and the riots now tearing through France, Belgium, Italy, and Germany are tracking that forecast in real time. The model indicates elevated unrest could persist into November before any temporary reprieve. More critically, the Civil Unrest and War Cycle models are converging simultaneously — a rare alignment pointing toward escalating instability through 2027 and a Panic Cycle in Civil Unrest by 2029.",
       "category_suggestion": "ecm_panic",
       "tag_suggestion": "civil_unrest_cycle"
+    },
+    {
+      "wp_id": 393615,
+      "title": "Inflation Remains Entrenched as the Fed Raises Rates",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
+      "predicted_date": "2027-06-01",
+      "synthesis": "The ECM forecast identifies a June 2027 turning point as particularly significant for interest rates and sovereign debt markets, with multiple models converging on that date. Supply-side inflation driven by war and energy costs is undermining the Fed's ability to manage the economy through conventional rate policy. The cycle warns that government borrowing dynamics and private-sector contraction may collide around this inflection, making mid-2027 a critical window to watch.",
+      "category_suggestion": "ecm_panic",
+      "tag_suggestion": "wave_inflection"
     }
   ],
-  "auto_cleaned_at": "2026-12-06T10:28:51.166761+00:00",
-  "auto_clean_dropped": 59
+  "auto_cleaned_at": "2026-12-13T16:04:48.393820+00:00",
+  "auto_clean_dropped": 60
 }

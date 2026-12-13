@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T10:24:55.158484+00:00",
+  "generated_at": "2026-12-13T16:00:44.201502+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "post_count": 1620,
-  "kept_count": 191,
+  "post_count": 1642,
+  "kept_count": 194,
   "usage": {
-    "input_tokens": 17290,
-    "output_tokens": 1509,
-    "estimated_cost_usd": 0.024835,
+    "input_tokens": 18778,
+    "output_tokens": 1910,
+    "estimated_cost_usd": 0.028328,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -14590,6 +14590,204 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "Post discusses Zurich's policy change in March 2027 and federal protection extension to March 2028 as context for current refugee crisis analysis, but makes no ECM-based prediction of a specific future event or turning point."
+    },
+    {
+      "wp_id": 393317,
+      "title": "Christian Genocide in the Holy Land",
+      "link": "https://www.armstrongeconomics.com/world-news/religion/christian-genocide-in-the-holy-land/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "News reporting and historical/demographic analysis of Christian persecution in the Middle East with no ECM reference, computer model prediction, or specific dated forecast."
+    },
+    {
+      "wp_id": 393303,
+      "title": "Interview on This Week in Money",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/interview-on-this-week-in-money/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post announcing a media appearance (Interview on This Week in Money) with no body content and no ECM-dated prediction."
+    },
+    {
+      "wp_id": 393471,
+      "title": "THANK YOU",
+      "link": "https://www.armstrongeconomics.com/uncategorized/thank-you-2/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post-conference thank you message with vague reference to 'what lies ahead' but no specific ECM prediction, dated turning point, or concrete forecasted event."
+    },
+    {
+      "wp_id": 393554,
+      "title": "The AI Boom Has a Refinancing Problem",
+      "link": "https://www.armstrongeconomics.com/world-news/technology-world-news/the-ai-boom-has-a-refinancing-problem/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of AI debt refinancing risks and bond market dynamics with historical railroad analogy; no ECM reference, computer model prediction, or specific dated forecast of a turning point."
+    },
+    {
+      "wp_id": 393544,
+      "title": "They Talked of Banning the AfD Now It Governs a German State",
+      "link": "https://www.armstrongeconomics.com/international-news/politics/they-talked-of-banning-the-afd-now-it-governs-a-german-state/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Political and economic analysis of AfD governance in Germany, European integration tensions, and nationalist party rise; no ECM reference or specific dated prediction of a future turning point."
+    },
+    {
+      "wp_id": 393550,
+      "title": "PRIVATE BLOG – The End of the Bitcoin Fairytale",
+      "link": "https://www.armstrongeconomics.com/world-news/cryptocurrency/private-blog-the-end-of-the-bitcoin-fairytale/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Private blog teaser with no substantive content, ECM reference only in URL; promotional post, not a forecast."
+    },
+    {
+      "wp_id": 393533,
+      "title": "BITCOIN – Is This Where the Fairytale Ends?",
+      "link": "https://www.armstrongeconomics.com/uncategorized/bitcoin-is-this-where-the-fairytale-ends/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "General commentary on Bitcoin's flaws and future threats (quantum computing, exit taxes); mentions 2032 as a time period but makes no specific ECM-dated prediction of a concrete event."
+    },
+    {
+      "wp_id": 393500,
+      "title": "Zelensky Says America Can End the War. What Is Kyiv Prepared to Do?",
+      "link": "https://www.armstrongeconomics.com/world-news/war/zelensky-says-america-can-end-the-war-what-is-kyiv-prepared-to-do/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Opinion piece on Ukraine war policy and Zelensky's negotiating stance; no ECM reference, no specific dated prediction."
+    },
+    {
+      "wp_id": 393508,
+      "title": "Zelensky Has No Claim to a Seat at the G20",
+      "link": "https://www.armstrongeconomics.com/uncategorized/zelensky-has-no-claim-to-a-seat-at-the-g20/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on current G20 summit (December 14-15, 2026) and Ukraine policy; no ECM reference, no specific dated prediction, no model-derived forecast."
+    },
+    {
+      "wp_id": 393490,
+      "title": "The Price of Oil Is Only Half the Story",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/energy/the-price-of-oil-is-only-half-the-story/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of current oil/diesel markets and energy supply chains; mentions World Economic Conference but contains no ECM reference, model prediction, or specific future dated forecast."
+    },
+    {
+      "wp_id": 393638,
+      "title": "General Michael Thomas Flynn at WEC 2026",
+      "link": "https://www.armstrongeconomics.com/armstrong-economics-upcoming-events/world-economic-conference/general-michael-thomas-flynn-at-wec-2026/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional/media appearance post with video link; no ECM forecast or specific dated prediction present."
+    },
+    {
+      "wp_id": 393634,
+      "title": "Netanyahu to the Bitter End",
+      "link": "https://www.armstrongeconomics.com/international-news/middle_east/netanyahu-to-the-bitter-end/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on Netanyahu's current political situation; references past April 2026 report (already occurred) without predicting a future ECM-dated event."
+    },
+    {
+      "wp_id": 393627,
+      "title": "Middle East",
+      "link": "https://www.armstrongeconomics.com/international-news/middle_east/middle-east/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2028-01-01",
+      "reason": "ECM reference with commitment to provide forecast in January 2027; mentions Middle East volatility will 'align with the ECM in 2028' and references an impending energy/debt crisis, but the specific predicted event is somewhat vague and the January 2027 answer is promised rather than delivered here."
+    },
+    {
+      "wp_id": 393618,
+      "title": "The Digital Euro and the Right to Take Your Money Out",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/the-digital-euro-and-the-right-to-take-your-money-out/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of digital euro testing and sovereign debt crisis risk; discusses ECB timeline (2027–2029) as factual background but makes no ECM-dated prediction of a specific future event."
+    },
+    {
+      "wp_id": 393557,
+      "title": "Why Gold Can Fall Before the Bigger Move",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/precious-metals/gold/why-gold-can-fall-before-the-bigger-move/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "General commentary on gold trading dynamics and sovereign debt; references Socrates arrays and reversals in a report context without making a specific dated ECM prediction in this post."
+    },
+    {
+      "wp_id": 393615,
+      "title": "Inflation Remains Entrenched as the Fed Raises Rates",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2027-06-01",
+      "reason": "Post references the ECM model ('The convergence of several models around the June Economic Confidence Model turning point') and predicts a specific turning point in June 2027 for interest rates and sovereign debt markets, though the precise predicted event is somewhat general."
+    },
+    {
+      "wp_id": 393603,
+      "title": "The EU Time Bomb",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/the-eu-time-bomb/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2028-01-01",
+      "reason": "Post directly references the computer model ('according to our computer') and explicitly predicts 'the negative interest time bomb, this starts by 2028' as a catalyst for EU debt crisis/breakup."
+    },
+    {
+      "wp_id": 393570,
+      "title": "The Housing Market Is Waiting for a Rate That May Never Come",
+      "link": "https://www.armstrongeconomics.com/real-estate/the-housing-market-is-waiting-for-a-rate-that-may-never-come/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post analyzes current housing market conditions and discusses Zillow's 2027 sales forecast, but contains no ECM reference, computer model prediction, or specific dated turning point prediction from Armstrong's model."
+    },
+    {
+      "wp_id": 393589,
+      "title": "Mamdani's $8 Billion Tax Plan and the Economics of Socialism",
+      "link": "https://www.armstrongeconomics.com/world-news/taxes/mamdanis-8-billion-tax-plan-and-the-economics-of-socialism/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post is opinion-based commentary on New York City's tax policy and socialist economics with no ECM reference, computer model, or specific dated prediction."
+    },
+    {
+      "wp_id": 393592,
+      "title": "Pigeon Drones",
+      "link": "https://www.armstrongeconomics.com/world-news/war/pigeon-drones/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post is historical and opinion commentary about pigeon-based surveillance technology with no ECM reference or dated forecast."
+    },
+    {
+      "wp_id": 393665,
+      "title": "The Forecaster – Director's Cut 2027",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/the-forecaster-directors-cut-2027/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post for a video release ('Coming Soon'); no ECM-dated prediction or specific forecasted event."
+    },
+    {
+      "wp_id": 393662,
+      "title": "1987 London",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/1987-london/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Media/video link to historical content (1987 London); no ECM reference, dated prediction, or forecasted event."
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T10:26:37.812562+00:00",
+  "generated_at": "2026-12-13T16:00:47.936777+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "input_post_count": 191,
-  "kept_count": 91,
+  "input_post_count": 194,
+  "kept_count": 93,
   "usage": {
-    "input_tokens": 2171,
-    "output_tokens": 204,
-    "estimated_cost_usd": 0.0031910000000000003,
+    "input_tokens": 2401,
+    "output_tokens": 266,
+    "estimated_cost_usd": 0.003731,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -1729,6 +1729,33 @@
       "confidence": "low",
       "predicted_date": null,
       "reason": "Post references known existing model dates ('2026 can be a high for the pound cyclically' and 'does not look good into 2028') without amending them; year-only '2028' lacks month-level specificity and no new forecast is introduced."
+    },
+    {
+      "wp_id": 393627,
+      "title": "Middle East",
+      "link": "https://www.armstrongeconomics.com/international-news/middle_east/middle-east/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post references existing ECM 2028 wave without amending it; promise of future detailed forecast in January is meta-commentary, not a new model-attributed prediction."
+    },
+    {
+      "wp_id": 393615,
+      "title": "Inflation Remains Entrenched as the Fed Raises Rates",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2027-06-01",
+      "reason": "Armstrong attributes to ECM a June 2027 economic confidence model turning point requiring particular attention, presented as a convergence of multiple models warranting analysis."
+    },
+    {
+      "wp_id": 393603,
+      "title": "The EU Time Bomb",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/the-eu-time-bomb/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2028-01-01",
+      "reason": "Armstrong explicitly attributes to the computer that the negative interest rate time bomb starts by 2028, marking the beginning of the EU debt crisis catalyst."
     }
   ]
 }

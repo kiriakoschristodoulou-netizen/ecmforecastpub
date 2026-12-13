@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T10:28:51.217179+00:00",
+  "generated_at": "2026-12-13T16:04:48.436529+00:00",
   "feed_type": "public",
-  "source_summary": "39 chart-derived ECM cycle dates + 32 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
-  "forecast_count": 71,
+  "source_summary": "39 chart-derived ECM cycle dates + 33 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
+  "forecast_count": 72,
   "forecasts": [
     {
       "id": "euro-wave2-trough-2026-01-11",
@@ -1244,6 +1244,38 @@
       "related_events": [],
       "origin": "blog",
       "first_seen_at": "2026-11-01T09:22:25.123299+00:00"
+    },
+    {
+      "id": "blog-393615",
+      "event_date": "2027-06-01",
+      "title": "Inflation Remains Entrenched as the Fed Raises Rates",
+      "subtitle": "",
+      "category": "ecm_panic",
+      "tag": "wave_inflection",
+      "importance": "medium",
+      "is_convergence": true,
+      "importance_justification": "Auto-derived from blog post synthesis. Standard blog-derived forecast.",
+      "synthesis": "The ECM forecast identifies a June 2027 turning point as particularly significant for interest rates and sovereign debt markets, with multiple models converging on that date. Supply-side inflation driven by war and energy costs is undermining the Fed's ability to manage the economy through conventional rate policy. The cycle warns that government borrowing dynamics and private-sector contraction may collide around this inflection, making mid-2027 a critical window to watch.",
+      "source": {
+        "name": "Armstrong Economics blog (public RSS)",
+        "url": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/inflation-remains-entrenched-as-the-fed-raises-rates/"
+      },
+      "related_events": [
+        {
+          "date": "2027-06-06",
+          "title": "Mexico, Chamber of Deputies",
+          "category": "election",
+          "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar"
+        },
+        {
+          "date": "2027-05-20",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ],
+      "origin": "blog",
+      "first_seen_at": "2026-12-13T16:04:48.436529+00:00"
     },
     {
       "id": "ecm-pi-target-2027-06-29",
