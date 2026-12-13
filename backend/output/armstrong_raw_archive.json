@@ -2,7 +2,7 @@
   "fetched_at": "2026-05-13T20:43:03.899401+00:00",
   "backfill_days": 180,
   "source": "armstrong_wp_rest_api",
-  "post_count": 1640,
+  "post_count": 1642,
   "posts": [
     {
       "wp_id": 386942,
@@ -17579,8 +17579,22 @@
       "content_html": "<div id=\"bsf_rt_marker\"></div><p><iframe loading=\"lazy\" title=\"The WW2 experiment to make pigeon-guided missiles | BBC Global\" width=\"500\" height=\"281\" src=\"https://www.youtube.com/embed/-GdmfDuzQvM?feature=oembed\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></p>\n<p>300,000 rubles per square kilometer. That is what the Moscow firm Neiry says it will charge to photograph land from the air with a <a href=\"https://www.cnn.com/2026/12/07/europe/russia-neiry-pigeon-drones-intl\" title=\"pigeon\" target=\"_blank\" rel=\"noopener\"><strong>pigeon</strong></a>. The company claims that a human operator can steer a camera-carrying bird remotely through a neural implant. A customer pays for pictures of an area. Neiry also talks about inspecting industrial sites, monitoring the environment and helping search crews look for missing people. A bird would have to bring back images that let someone on the ground spot what they were looking for. That is the job. CNN found no independent verification that the birds can do what the company advertises.</p>\n<p><img loading=\"lazy\" decoding=\"async\" class=\"aligncenter\" src=\"https://cf.eip.telegraph.co.uk/story-carousel/content/2026/02/04/1770219758751.jpg\" alt=\"How Russia uses neural chips to turn live pigeons into drones\" width=\"626\" height=\"626\"  title=\"1770219758751\"/></p>\n<p>Neiry says \"the longest flight lasted more than 10 hours.\" I would ask how much of that time the bird spent where the operator wanted it. The distinction would have been familiar to the CIA. In the 1970s, the agency strapped miniature cameras to pigeons for reconnaissance. Read the CIA's own account of how that ended. The birds had trouble flying over the precise places the agency wanted photographed. A pigeon is quite good at getting home. That was of limited comfort to the man who wanted a picture of something along the way.</p>\n<p>The irony is that pigeons had already done useful work in two world wars because people understood what the birds could do. In October 1918, American troops were cut off in the Argonne Forest, and the story of the pigeon Cher Ami became part of the history of the Lost Battalion. In 1943, British troops took the Italian village of Calvi Vecchia ahead of schedule. Allied planes were still due to bomb it. A US Army pigeon named G.I. Joe carried the message that stopped the raid, covering 20 miles in 20 minutes according to the organization that awarded him the Dickin Medal. Nobody needed to tell that bird where to turn halfway there. They needed him to do what a homing pigeon does, and men lived because he did it.</p>\n<p>At about the same time, the psychologist B. F. Skinner was working on Project Pigeon. The idea was to put a pigeon inside a weapon and use its learned behavior to guide it. There is surviving film of a bird pecking at an image of a ship. The experiment is sometimes described as a kamikaze pigeon program and the prototype is in the Smithsonian.</p>\n<p>I find it remarkable how quickly people forget these episodes whenever somebody comes along with a new piece of equipment. The American military once gave a pigeon a medal for carrying a message that saved soldiers from their own aircraft. The CIA later judged a pigeon by whether it brought home the photograph somebody in an office had requested. Now a company wants to put an implant in the bird and charge by the square kilometer. If they really can help find a missing person, let them show that in conditions somebody else can verify. And before anyone starts dreaming up what else these birds could do, I would ask who gets to decide what happens to the animal once the demonstration is over. Given the history, I doubt anyone selling the equipment has given that question half as much thought as the price.</p>\n",
       "date_published": "2026-12-10T00:02:27",
       "link": "https://www.armstrongeconomics.com/world-news/war/pigeon-drones/"
+    },
+    {
+      "wp_id": 393665,
+      "title": "The Forecaster – Director's Cut 2027",
+      "content_html": "<div id=\"bsf_rt_marker\"></div><h1 style=\"text-align: center;\">Coming Soon</h1>\n<div style=\"width: 916px;\" class=\"wp-video\"><video class=\"wp-video-shortcode\" id=\"video-393665-1\" width=\"916\" height=\"504\" preload=\"metadata\" controls=\"controls\"><source type=\"video/mp4\" src=\"https://www.armstrongeconomics.com/wp-content/uploads/2026/12/Forecaster-2026-1.mp4?_=1\" /><a href=\"https://www.armstrongeconomics.com/wp-content/uploads/2026/12/Forecaster-2026-1.mp4\">https://www.armstrongeconomics.com/wp-content/uploads/2026/12/Forecaster-2026-1.mp4</a></video></div>\n<p> </p>\n",
+      "date_published": "2026-12-13T00:01:05",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/the-forecaster-directors-cut-2027/"
+    },
+    {
+      "wp_id": 393662,
+      "title": "1987 London",
+      "content_html": "<div id=\"bsf_rt_marker\"></div><div style=\"width: 640px;\" class=\"wp-video\"><video class=\"wp-video-shortcode\" id=\"video-393662-1\" width=\"640\" height=\"480\" preload=\"metadata\" controls=\"controls\"><source type=\"video/mp4\" src=\"https://www.armstrongeconomics.com/wp-content/uploads/2022/09/TIR-London-1987.mp4?_=1\" /><a href=\"https://www.armstrongeconomics.com/wp-content/uploads/2022/09/TIR-London-1987.mp4\">https://www.armstrongeconomics.com/wp-content/uploads/2022/09/TIR-London-1987.mp4</a></video></div>\n",
+      "date_published": "2026-12-12T14:28:10",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/1987-london/"
     }
   ],
   "mojibake_fixed_at": "2026-05-14T22:35:19.232943+03:00",
-  "last_rss_run_at": "2026-12-11T14:45:43.513638+00:00"
+  "last_rss_run_at": "2026-12-13T13:01:24.358288+00:00"
 }
