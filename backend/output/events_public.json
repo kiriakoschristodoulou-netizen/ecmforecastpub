@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-13T16:04:48.436529+00:00",
+  "generated_at": "2026-12-20T08:17:26.798686+00:00",
   "feed_type": "public",
   "source_summary": "39 chart-derived ECM cycle dates + 33 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
   "forecast_count": 72,

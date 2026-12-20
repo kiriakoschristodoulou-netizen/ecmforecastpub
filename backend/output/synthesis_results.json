@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T16:04:48.317400+00:00",
+  "generated_at": "2026-12-20T08:17:26.642045+00:00",
   "partial": false,
   "model": "claude-sonnet-4-6",
   "post_count": 33,
   "usage": {
-    "input_tokens": 92034,
-    "output_tokens": 9382,
-    "estimated_cost_usd": 0.416832,
+    "input_tokens": 94224,
+    "output_tokens": 9732,
+    "estimated_cost_usd": 0.428652,
     "model": "claude-sonnet-4-6"
   },
   "results": [
@@ -308,6 +308,6 @@
       "tag_suggestion": "wave_inflection"
     }
   ],
-  "auto_cleaned_at": "2026-12-13T16:04:48.393820+00:00",
-  "auto_clean_dropped": 60
+  "auto_cleaned_at": "2026-12-20T08:17:26.743437+00:00",
+  "auto_clean_dropped": 63
 }

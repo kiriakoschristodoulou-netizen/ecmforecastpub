@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T16:00:44.201502+00:00",
+  "generated_at": "2026-12-20T08:13:10.406394+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "post_count": 1642,
-  "kept_count": 194,
+  "post_count": 1663,
+  "kept_count": 199,
   "usage": {
-    "input_tokens": 18778,
-    "output_tokens": 1910,
-    "estimated_cost_usd": 0.028328,
+    "input_tokens": 20378,
+    "output_tokens": 1869,
+    "estimated_cost_usd": 0.029723,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -14788,6 +14788,195 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "Media/video link to historical content (1987 London); no ECM reference, dated prediction, or forecasted event."
+    },
+    {
+      "wp_id": 393716,
+      "title": "Bill Gates & the Business of Fear",
+      "link": "https://www.armstrongeconomics.com/world-news/corruption/bill-gates-the-business-of-fear/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Opinion piece analyzing Bill Gates' statements and commercial interests in AI/cybersecurity; no ECM reference, no specific dated prediction, and no model-derived forecast."
+    },
+    {
+      "wp_id": 393719,
+      "title": "Antifa Attack in Germany Leaves AfD Politician Hospitalized",
+      "link": "https://www.armstrongeconomics.com/international-news/germany/antifa-attack-in-germany-leaves-afd-politician-hospitalized/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2027-01-01",
+      "reason": "References Armstrong's Civil Unrest Model and warns it 'warrants particular attention as we move into 2027,' predicting increased political violence and civil unrest in 2027, though the specific event and date are somewhat implicit rather than explicit."
+    },
+    {
+      "wp_id": 393700,
+      "title": "Trump – Putin – Xi",
+      "link": "https://www.armstrongeconomics.com/international-news/ukraine/trump-putin-xi/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Q&A response offering opinions on Trump, Putin, Xi, and Zelensky with historical commentary; no ECM reference, no specific dated prediction for a future event."
+    },
+    {
+      "wp_id": 393709,
+      "title": "Buffett Dies & Now the Greatest Trader in History Retires",
+      "link": "https://www.armstrongeconomics.com/humor/buffett-dies-now-the-greatest-trade-in-history-retires/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Brief commentary on Nancy Pelosi's trading record and mention of the computer's forecasting ability in past tense; no specific future dated prediction or ECM-derived forecast."
+    },
+    {
+      "wp_id": 393643,
+      "title": "Austria Expands Service Requirements Citing Ukraine War",
+      "link": "https://www.armstrongeconomics.com/world-news/war/austria-expands-services-requirements-citing-ukraine-war/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of Austria's expansion of military service requirements and conscription policy; contextual references to 2027 and 2029 implementation dates but no ECM reference and no specific event prediction tied to the model."
+    },
+    {
+      "wp_id": 393648,
+      "title": "Washington Moves to Ban Chinese Cars Until 2042",
+      "link": "https://www.armstrongeconomics.com/world-news/world-trade/washington-moves-to-ban-chinese-cars-until-2042/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on the House bill banning Chinese cars and competitive dynamics; no ECM reference, specific dated prediction, or future turning point prediction."
+    },
+    {
+      "wp_id": 393651,
+      "title": "Costco & the Economics of Panic Buying",
+      "link": "https://www.armstrongeconomics.com/behavioral-economics/costco-the-economics-of-panic-buying/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on panic buying and consumer psychology; mentions 2027 generally but only as context for 'erratic behavior' without specific ECM-linked event prediction or turning point date."
+    },
+    {
+      "wp_id": 393672,
+      "title": "Manipulating People to Violence",
+      "link": "https://www.armstrongeconomics.com/international-news/rule-of-law/manipulating-people-to-violence/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Commentary on manipulation, violence, and historical demonization; no ECM reference or specific dated forecast."
+    },
+    {
+      "wp_id": 393684,
+      "title": "Netanyahu & Israel",
+      "link": "https://www.armstrongeconomics.com/international-news/israel/netanyahu-israel/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2027-02-01",
+      "reason": "Armstrong predicts Feb/March and June 2027 as critical periods for Israel based on his cycle analysis, with specific future dates tied to geopolitical developments."
+    },
+    {
+      "wp_id": 393679,
+      "title": "WEC World Share Market Report for 2027",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/stock-indicies/wec-world-share-market-report-for-2027/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post announcing availability of a report; no ECM forecast or specific dated prediction."
+    },
+    {
+      "wp_id": 393907,
+      "title": "The AI Bill of Rights – Protection or Control?",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/ai-computers/the-ai-bill-of-rights-protection-or-control/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Opinion piece analyzing proposed AI Bill of Rights and government regulatory framework; no ECM reference, specific dated prediction, or future turning point prediction."
+    },
+    {
+      "wp_id": 393810,
+      "title": "India and the United States – Trade to Reach $500B by 2030",
+      "link": "https://www.armstrongeconomics.com/world-news/world-trade/india-and-the-united-states-trade-to-reach-500b-by-2030/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "News analysis of India-US trade agreement with general forward-looking commentary about economic power shifts; mentions 2030 and 2032 as contextual timeframes but makes no ECM-derived specific event prediction."
+    },
+    {
+      "wp_id": 393903,
+      "title": "The Housing Market Is Warning Us About 2027",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-housing-market-is-warning-us-about-2027/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2027-06-01",
+      "reason": "References the Economic Confidence Model with a specific turning point in June 2027, predicting significant economic difficulties and market convergence at that date."
+    },
+    {
+      "wp_id": 393825,
+      "title": "Europe Can Only Agree on Birds",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/europe-can-only-agree-on-birds/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Commentary on EU currency redesign and structural problems of the European Union; no ECM reference or specific dated prediction of a future event."
+    },
+    {
+      "wp_id": 393820,
+      "title": "Canada's Inflation Problem",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/canadas-inflation-problem/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Analysis of Canadian inflation, household debt, and monetary policy with mention of sovereign debt markets becoming important in 2027; references World Economic Conference but makes no specific ECM-derived dated prediction for a concrete turning point."
+    },
+    {
+      "wp_id": 393815,
+      "title": "Wholesale Prices Seem Tame?",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/inflation/wholesale-prices-seem-tame/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post discusses current inflation trends and Fed policy without referencing the ECM model or making a specific dated prediction; mention of 'bond markets warrant particular attention in 2027' is general commentary without a concrete predicted event."
+    },
+    {
+      "wp_id": 393868,
+      "title": "Echo for Centuries",
+      "link": "https://www.armstrongeconomics.com/behavioral-economics/echo-for-centuries/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "This is a Q&A/testimonial post praising Armstrong's work and discussing the history of his cycle discovery, with no specific dated prediction for a future event."
+    },
+    {
+      "wp_id": 393939,
+      "title": "The Digital Euro and the Future of Financial Freedom",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/the-digital-euro-and-the-future-of-financial-freedom/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2029-01-01",
+      "reason": "Post references the Economic Confidence Model's major turning point approaching in 2029 and states 'The proposed timing of the digital euro is particularly interesting in light of our Economic Confidence Model and the major turning point approaching in 2029,' predicting increased economic pressures around this ECM date."
+    },
+    {
+      "wp_id": 393916,
+      "title": "Lab-Grown Meat and the Billion Dollar Food Experiment",
+      "link": "https://www.armstrongeconomics.com/international-news/disease/lab-grown-meat-and-the-billion-dollar-food-experiment/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post is opinion/analysis of lab-grown meat industry trends without referencing the ECM model or making a specific dated prediction."
+    },
+    {
+      "wp_id": 393935,
+      "title": "The Slow Liquidation of the European Economy",
+      "link": "https://www.armstrongeconomics.com/international-news/germany/the-slow-liquidation-of-the-european-economy/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2027-06-01",
+      "reason": "Post explicitly references the Economic Confidence Model and states 'The June 2027 Economic Confidence Model turning point warrants considerable attention' with specific prediction of increased economic pressures for European economy and sovereign debt markets at that date."
+    },
+    {
+      "wp_id": 393960,
+      "title": "PRIVATE BLOG –Negotiation was Once Part of National Security",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/stock-indicies/private-blog-negotiation-was-once-part-of-national-security/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "This is a promotional teaser for Socrates subscribers with no specific ECM prediction, dated event, or forecast content."
     }
   ]
 }
