@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-20T08:17:26.798686+00:00",
+  "generated_at": "2026-12-27T08:55:56.942099+00:00",
   "feed_type": "public",
-  "source_summary": "39 chart-derived ECM cycle dates + 33 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
-  "forecast_count": 72,
+  "source_summary": "39 chart-derived ECM cycle dates + 34 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
+  "forecast_count": 73,
   "forecasts": [
     {
       "id": "euro-wave2-trough-2026-01-11",
@@ -1524,6 +1524,25 @@
       "related_events": [],
       "origin": "blog",
       "first_seen_at": "2026-10-25T07:41:19.584521+00:00"
+    },
+    {
+      "id": "blog-393755",
+      "event_date": "2032-06-01",
+      "title": "Social Security and the Crisis of 2032",
+      "subtitle": "",
+      "category": "ecm_panic",
+      "tag": "wave_inflection",
+      "importance": "medium",
+      "is_convergence": false,
+      "importance_justification": "Auto-derived from blog post synthesis. Standard blog-derived forecast.",
+      "synthesis": "The ECM forecast has targeted 2032 for decades as a major inflection point in economic and political confidence, and Social Security's projected trust fund depletion in June 2032 now aligns precisely with that cycle. The structural flaws—demographic shifts, government borrowing against trust fund assets, and rising debt service costs—are converging as reserves decline. A potential 22–26% benefit cut would trigger a crisis of confidence in government obligations that extends well beyond retirement payments.",
+      "source": {
+        "name": "Armstrong Economics blog (public RSS)",
+        "url": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/social-security-and-the-crisis-of-2032/"
+      },
+      "related_events": [],
+      "origin": "blog",
+      "first_seen_at": "2026-12-27T08:55:56.942099+00:00"
     },
     {
       "id": "blog-379889",

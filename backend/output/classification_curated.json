@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T08:13:16.898553+00:00",
+  "generated_at": "2026-12-27T08:51:22.997306+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "input_post_count": 199,
-  "kept_count": 96,
+  "input_post_count": 202,
+  "kept_count": 99,
   "usage": {
-    "input_tokens": 4267,
-    "output_tokens": 501,
-    "estimated_cost_usd": 0.006772,
+    "input_tokens": 4302,
+    "output_tokens": 370,
+    "estimated_cost_usd": 0.006152,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -1801,6 +1801,33 @@
       "confidence": "high",
       "predicted_date": "2027-06-01",
       "reason": "Armstrong explicitly attributes to the Economic Confidence Model 'a significant turning point in June 2027' as critical for European sovereign debt markets and economy, with specific month-level precision."
+    },
+    {
+      "wp_id": 393913,
+      "title": "The Sovereign Debt Crisis Is Already Unfolding",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/the-sovereign-debt-crisis-is-already-unfolding/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2027-06-01",
+      "reason": "Armstrong attributes to his models a 'significant convergence of turning points surrounding the June 2027 Economic Confidence Model target' and states 'our models are pointing to increasing economic difficulties into 2028, a major turning point in 2029, and a fundamental restructuring of the monetary system into 2032'—these are model-derived dated predictions."
+    },
+    {
+      "wp_id": 393755,
+      "title": "Social Security and the Crisis of 2032",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/social-security-and-the-crisis-of-2032/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2032-06-01",
+      "reason": "Armstrong states 'our computer has been targeting 2032 for decades as a major period of economic and political transformation' and explicitly attributes the 2032 crisis convergence to his long-term models, with Social Security trust fund depletion projected for June 2032 by the Penn Wharton Budget Model aligning with his ECM."
+    },
+    {
+      "wp_id": 393943,
+      "title": "China Expands the Digital Yuan as the World Moves Away From SWIFT",
+      "link": "https://www.armstrongeconomics.com/international-news/china/china-expands-the-digital-yuan-as-the-world-moves-away-from-swift/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2029-01-01",
+      "reason": "Armstrong references 'the major Economic Confidence Model turning point in 2029' as a dated model prediction regarding geopolitical and monetary system fragmentation, though the prediction is year-only without month specificity."
     }
   ]
 }

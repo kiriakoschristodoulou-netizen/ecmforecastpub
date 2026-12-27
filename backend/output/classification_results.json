@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T08:13:10.406394+00:00",
+  "generated_at": "2026-12-27T08:51:18.197393+00:00",
   "partial": false,
   "model": "claude-haiku-4-5-20251001",
-  "post_count": 1663,
-  "kept_count": 199,
+  "post_count": 1681,
+  "kept_count": 202,
   "usage": {
-    "input_tokens": 20378,
-    "output_tokens": 1869,
-    "estimated_cost_usd": 0.029723,
+    "input_tokens": 16699,
+    "output_tokens": 1456,
+    "estimated_cost_usd": 0.023979,
     "model": "claude-haiku-4-5-20251001"
   },
   "results": [
@@ -14977,6 +14977,168 @@
       "confidence": "high",
       "predicted_date": null,
       "reason": "This is a promotional teaser for Socrates subscribers with no specific ECM prediction, dated event, or forecast content."
+    },
+    {
+      "wp_id": 393748,
+      "title": "The Relentless Assault on Our Right to Privacy",
+      "link": "https://www.armstrongeconomics.com/world-news/government-surveilance/the-relentless-assault-on-our-right-to-privacy/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Opinion piece on privacy legislation and historical context; no ECM reference, specific dated prediction, or future turning point."
+    },
+    {
+      "wp_id": 393722,
+      "title": "Brussels Suddenly Recognizes the Importance of Cash",
+      "link": "https://www.armstrongeconomics.com/international-news/europes-current-economy/brussels-suddenly-recognizes-the-importance-of-cash/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Analysis of EU cash policy and financial system vulnerabilities; no ECM model reference or specific dated prediction."
+    },
+    {
+      "wp_id": 394013,
+      "title": "Who is the Bigger Fool?",
+      "link": "https://www.armstrongeconomics.com/uncategorized/who-is-the-bigger-fool/",
+      "is_forecast": false,
+      "confidence": "medium",
+      "predicted_date": null,
+      "reason": "Contains passing reference to 2032 and ECM comment ('part of bringing everything down as we head into 2032') but this is contextual opinion without a specific predicted event tied to that date."
+    },
+    {
+      "wp_id": 394004,
+      "title": "Genius has its Limits – Stupidity is Boundless",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/opinion/genius-has-its-limits-stupidity-is-boundless/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Q&A response about climate activism and historical/mythological commentary; no ECM model reference or dated prediction."
+    },
+    {
+      "wp_id": 393993,
+      "title": "PRIVATE BLOG – Benchmarks in Metals",
+      "link": "https://www.armstrongeconomics.com/markets-by-sector/precious-metals/private-blog-benchmarks-in-metals/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Promotional post for private subscriber content; no actual forecast content provided."
+    },
+    {
+      "wp_id": 393932,
+      "title": "Interview: The Economic Reset",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/interview-the-economic-reset/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post body is empty; cannot assess whether it contains an ECM forecast or commentary."
+    },
+    {
+      "wp_id": 393987,
+      "title": "Epstein's 'Lolita Express' Flight Log",
+      "link": "https://www.armstrongeconomics.com/uncategorized/epsteins-lolita-express-flight-log/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "News reporting on FBI release of Epstein flight logs with no ECM reference, specific dated prediction, or future economic/political forecast."
+    },
+    {
+      "wp_id": 393738,
+      "title": "Navigating Cyber Attacks, Power Grids Down, Societal Unrest & WW III",
+      "link": "https://www.armstrongeconomics.com/armstrong-in-the-media/navigating-cyber-attacks-power-grids-down-societal-unrest-ww-iii/",
+      "is_forecast": false,
+      "confidence": "low",
+      "predicted_date": null,
+      "reason": "Post body is empty; cannot assess whether it contains an ECM forecast or commentary."
+    },
+    {
+      "wp_id": 393752,
+      "title": "Germany – When Bureaucracy Loses All Sense of Humanity",
+      "link": "https://www.armstrongeconomics.com/international-news/germany/germany-when-bureaucracy-loses-all-sense-of-humanity/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Opinion and analysis of German bureaucratic overreach with no ECM model reference or specific dated prediction of a future event."
+    },
+    {
+      "wp_id": 393913,
+      "title": "The Sovereign Debt Crisis Is Already Unfolding",
+      "link": "https://www.armstrongeconomics.com/armstrongeconomics101/economics/the-sovereign-debt-crisis-is-already-unfolding/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2027-06-01",
+      "reason": "Post explicitly references the Economic Confidence Model with a specific dated turning point: 'we have a significant convergence of turning points surrounding the June 2027 Economic Confidence Model target' predicting government debt refinancing crises and bond market stress."
+    },
+    {
+      "wp_id": 393725,
+      "title": "The Affordability Crisis in the Used Car Market",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-affordability-crisis-in-the-used-car-market/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "General economic analysis of declining purchasing power in the used car market with commentary on 2027 trends, but no ECM reference, specific dated prediction, or model-based forecast."
+    },
+    {
+      "wp_id": 393755,
+      "title": "Social Security and the Crisis of 2032",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/social-security-and-the-crisis-of-2032/",
+      "is_forecast": true,
+      "confidence": "high",
+      "predicted_date": "2032-01-01",
+      "reason": "Post explicitly references Armstrong's computer model targeting 2032 as 'a major period of economic and political transformation' and predicts a Social Security/sovereign debt crisis converging at that date."
+    },
+    {
+      "wp_id": 393975,
+      "title": "The Never-Ending Quest for World War III",
+      "link": "https://www.armstrongeconomics.com/uncategorized/the-never-ending-quest-for-world-war-iii/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Political commentary and opinion on Hillary Clinton, Neocons, and historical events; no ECM reference, specific dated prediction, or model-based forecast."
+    },
+    {
+      "wp_id": 393745,
+      "title": "Merry Christmas to All",
+      "link": "https://www.armstrongeconomics.com/uncategorized/merry-christmas-to-all/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post body is empty; no content to evaluate."
+    },
+    {
+      "wp_id": 393943,
+      "title": "China Expands the Digital Yuan as the World Moves Away From SWIFT",
+      "link": "https://www.armstrongeconomics.com/international-news/china/china-expands-the-digital-yuan-as-the-world-moves-away-from-swift/",
+      "is_forecast": true,
+      "confidence": "medium",
+      "predicted_date": "2029-01-01",
+      "reason": "Post references Armstrong's Economic Confidence Model turning point in 2029 and predicts fragmentation of international monetary systems and de-dollarization trends converging at that date."
+    },
+    {
+      "wp_id": 393742,
+      "title": "The Rising Cost of Christmas in America",
+      "link": "https://www.armstrongeconomics.com/international-news/north_america/americas-current-economy/the-rising-cost-of-christmas-in-america/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post analyzes current Christmas spending data and inflation trends without referencing ECM, the computer model, or making any specific dated predictions about future events."
+    },
+    {
+      "wp_id": 394057,
+      "title": "Stuffing the Supreme Court to Overthrow the Constitution",
+      "link": "https://www.armstrongeconomics.com/uncategorized/stuffing-the-supreme-court-to-overthrow-the-constitution/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post discusses Supreme Court reform proposals and historical parallels to FDR's 1937 court-packing attempt, with no ECM reference or specific dated forecast for a future turning point."
+    },
+    {
+      "wp_id": 394053,
+      "title": "Ukraine The Truth",
+      "link": "https://www.armstrongeconomics.com/international-news/ukraine/ukraine-the-truth-3/",
+      "is_forecast": false,
+      "confidence": "high",
+      "predicted_date": null,
+      "reason": "Post presents commentary and reader discussion about current events in Ukraine with no ECM reference or specific dated prediction of a future event."
     }
   ]
 }
