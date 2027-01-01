@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T08:55:56.942099+00:00",
+  "generated_at": "2027-01-01T11:31:53.576920+00:00",
   "feed_type": "public",
-  "source_summary": "39 chart-derived ECM cycle dates + 34 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 164 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
+  "source_summary": "39 chart-derived ECM cycle dates + 34 blog-derived forecasts (Pass 1 -> 1.5 -> 2 synthesis, auto-cleaned). 167 scheduled events attached within per-category windows (FOMC +/-14d, elections +/-5d). Merged and sorted ascending by event_date. first_seen_at preserved across rebuilds; new entries get now.",
   "forecast_count": 73,
   "forecasts": [
     {
@@ -1068,6 +1068,12 @@
           "title": "20-Year Bond auction (reopening)",
           "category": "sovereign_debt",
           "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         }
       ],
       "origin": "blog",
@@ -1088,7 +1094,14 @@
         "name": "Armstrong Economics Greece BMK 10Y YLD Yearly Timing Arrays (Chart 9)",
         "url": null
       },
-      "related_events": [],
+      "related_events": [
+        {
+          "date": "2026-12-30",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ],
       "origin": "chart",
       "first_seen_at": "2026-05-18T10:07:25.147493+00:00"
     },
@@ -1350,7 +1363,14 @@
         "name": "Armstrong Economics Greece BMK 10Y YLD Yearly Timing Arrays (Chart 9)",
         "url": null
       },
-      "related_events": [],
+      "related_events": [
+        {
+          "date": "2027-12-30",
+          "title": "FOMC meeting",
+          "category": "central_bank",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+        }
+      ],
       "origin": "chart",
       "first_seen_at": "2026-05-18T10:07:25.147493+00:00"
     },

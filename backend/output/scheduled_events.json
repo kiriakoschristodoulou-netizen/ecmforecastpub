@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-01T21:39:17.407152+00:00",
-  "event_count": 164,
+  "generated_at": "2027-01-01T11:31:53.521190+00:00",
+  "event_count": 167,
   "sources": [
     "fomc",
     "wikipedia_electoral",
@@ -872,6 +872,13 @@
       "source": "treasury_pattern"
     },
     {
+      "date": "2026-12-30",
+      "title": "FOMC meeting",
+      "category": "central_bank",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source": "fomc"
+    },
+    {
       "date": "2027-01-13",
       "title": "30-Year Bond auction (reopening)",
       "category": "sovereign_debt",
@@ -933,6 +940,13 @@
       "category": "sovereign_debt",
       "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/",
       "source": "treasury_pattern"
+    },
+    {
+      "date": "2027-04-11",
+      "title": "France, President",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
+      "source": "wikipedia_electoral"
     },
     {
       "date": "2027-04-14",
@@ -1157,6 +1171,13 @@
       "category": "sovereign_debt",
       "url": "https://www.treasurydirect.gov/auctions/when-auctions-happen/",
       "source": "treasury_pattern"
+    },
+    {
+      "date": "2027-12-30",
+      "title": "FOMC meeting",
+      "category": "central_bank",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "source": "fomc"
     }
   ]
 }

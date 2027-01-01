@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "source": "wikipedia_electoral",
-  "generated_at": "2026-12-01T21:39:17.235006+00:00",
-  "event_count": 37,
+  "generated_at": "2027-01-01T11:31:53.286399+00:00",
+  "event_count": 38,
   "events": [
     {
       "date": "2026-02-08",
@@ -217,6 +217,13 @@
     {
       "date": "2027-02-01",
       "title": "Brazil, President of the Federal Senate",
+      "category": "election",
+      "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
+      "source": "wikipedia_electoral"
+    },
+    {
+      "date": "2027-04-11",
+      "title": "France, President",
       "category": "election",
       "url": "https://en.wikipedia.org/wiki/2027_national_electoral_calendar",
       "source": "wikipedia_electoral"
